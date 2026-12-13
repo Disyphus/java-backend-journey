@@ -47,4 +47,21 @@ public class Account {
         System.out.println("Account Number : " + this.accountNumber);
         System.out.println("Current Balance : " + this.accountBalance);
     }
+
+
+    // getters 
+    public int getAccountNumber(){
+        return this.accountNumber;
+    }
+    public String getAccountHolder(){
+        return this.accountHolder;
+    }
+    public double getAccountBalance(){
+        return  this.accountBalance;
+    }
+
+    //setters 
+    public void setAccountHolder(String name){
+        this.accountHolder = name;
+    }
 }
